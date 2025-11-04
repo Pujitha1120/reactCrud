@@ -1,0 +1,198 @@
+/* ==== General Page Styling ==== */
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==== Container Styling ==== */
+div {
+  max-width: 1000px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==== Heading ==== */
+h1 {
+  text-align: center;
+  color: #333;
+  font-weight: 600;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+/* ==== Form Box ==== */
+form {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ==== Input Fields ==== */
+input[type="text"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+/* ==== Buttons ==== */
+button {
+  font-family: inherit;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease-in-out;
+  margin: 4px;
+  padding: 10px 15px;
+  font-size: 1rem;
+}
+
+/* Primary button (e.g., Submit or Add) */
+button:first-of-type {
+  background-color: #007bff;
+  color: #fff;
+}
+
+button:first-of-type:hover {
+  background-color: #0056b3;
+}
+
+/* Default form submit button */
+form button {
+  background-color: #4a90e2;
+  color: #fff;
+}
+
+form button:hover {
+  background-color: #357abd;
+}
+
+/* ==== Table Styling ==== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+thead {
+  background-color: #007bff;
+  color: white;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+  background-color: #f2f8ff;
+}
+
+/* ==== Operation Buttons in Table ==== */
+td button {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  margin-right: 5px;
+}
+
+td button:nth-child(1) {
+  background-color: #ffc107;
+  color: #000;
+}
+
+td button:nth-child(1):hover {
+  background-color: #e0a800;
+}
+
+td button:nth-child(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+td button:nth-child(2):hover {
+  background-color: #c82333;
+}
+
+/* ==== Responsive Design ==== */
+@media (max-width: 768px) {
+  div {
+    padding: 20px;
+  }
+
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+
+  td {
+    padding: 10px 0;
+    border: none;
+    position: relative;
+  }
+
+  td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #333;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+  }
+
+  td:last-child {
+    text-align: right;
+  }
+
+  form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+
